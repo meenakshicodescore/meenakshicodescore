@@ -22,45 +22,43 @@ I'm particularly interested in full-stack development, problem-solving, and crea
 
 *Turning curiosity into code.*
 
-### 01 · Web Basics
-<sub>Where it starts</sub>
+### 01 · Programming & Web Technologies
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" alt="HTML"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" alt="CSS"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" alt="JavaScript"/>
+<sub>Building strong foundations</sub>
 
-<sub>HTML · CSS · JavaScript</sub>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="44" alt="Java"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
 
-### 02 · Programming
-<sub>Core logic</sub>
+<sub>HTML · CSS · JavaScript · Java · Python</sub>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="46" alt="Java"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python"/>
+### 02 · Frontend Development
 
-<sub>Java · Python</sub>
-
-### 03 · Frontend
 <sub>Design & interface</sub>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" alt="React"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" alt="Tailwind CSS"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="42" alt="Bootstrap"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" alt="Tailwind CSS"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" alt="Bootstrap"/>
 
 <sub>React · Tailwind CSS · Bootstrap</sub>
 
-### 04 · Backend
+### 03 · Backend Development
+
 <sub>Server side</sub>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" alt="Node.js"/> &nbsp;
-<img src="https://cdn.simpleicons.org/express/ffffff" width="42" alt="Express"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js"/> &nbsp;
+<img src="https://cdn.simpleicons.org/express/ffffff" width="40" alt="Express"/>
 
 <sub>Node.js · Express</sub>
 
-### 05 · Databases
+### 04 · Databases
+
 <sub>Data storage</sub>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="42" alt="MongoDB"/> &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="46" alt="MySQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" alt="MongoDB"/> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="44" alt="MySQL"/>
 
 <sub>MongoDB · MySQL</sub>
 
@@ -96,7 +94,7 @@ I'm particularly interested in full-stack development, problem-solving, and crea
 
 <img src="https://streak-stats.demolab.com?user=meenakshicodescore&theme=transparent&hide_border=true" height="130" alt="GitHub Streak"/>
 
-<sub>Code. Contribute. Evolve.</sub>
+
 
 ---
 
